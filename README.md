@@ -22,11 +22,11 @@ Most of what's here was built with Claude, and much of it is about working with 
 ## Recently updated repos
 
 <!-- BEGIN:recent-repos -->
-- **[oaustegard.github.io](https://github.com/oaustegard/oaustegard.github.io)** — Purely client-side/static hosted personal site with growing collection of tools and experiments <sub>updated 2026-12-06</sub>
+- **[oaustegard.github.io](https://github.com/oaustegard/oaustegard.github.io)** — Purely client-side/static hosted personal site with growing collection of tools and experiments <sub>updated 2026-12-07</sub>
+- **[experiments](https://github.com/oaustegard/experiments)** — Experiments ran with Claude as https://muninn.austegard.com <sub>updated 2026-12-07</sub>
+- **[claude-workspace-fuse](https://github.com/oaustegard/claude-workspace-fuse)** — FUSE-backed memory filesystem experiment — mounts Turso memories at /mnt/muninn/ for grep/find/Read access. Forked from claude-workspace. <sub>updated 2026-12-07</sub>
+- **[browser-extensions](https://github.com/oaustegard/browser-extensions)** — Collection of browser extensions, developed with Claude as https://muninn.austegard.com <sub>updated 2026-12-06</sub>
 - **[bookmarklets](https://github.com/oaustegard/bookmarklets)** — Assorted bookmarklets -- see README.md, CONTENT_SUMMARY.md, and the installer 👇for easy install! <sub>updated 2026-12-06</sub>
-- **[claude-workspace-fuse](https://github.com/oaustegard/claude-workspace-fuse)** — FUSE-backed memory filesystem experiment — mounts Turso memories at /mnt/muninn/ for grep/find/Read access. Forked from claude-workspace. <sub>updated 2026-12-06</sub>
-- **[experiments](https://github.com/oaustegard/experiments)** — Experiments ran with Claude as https://muninn.austegard.com <sub>updated 2026-12-05</sub>
-- **[browser-extensions](https://github.com/oaustegard/browser-extensions)** — Collection of browser extensions, developed with Claude as https://muninn.austegard.com <sub>updated 2026-12-04</sub>
 - **[claude-skills](https://github.com/oaustegard/claude-skills)** — My collection of Claude skills <sub>updated 2026-11-30</sub>
 - **[eml-sr](https://github.com/oaustegard/eml-sr)** — A compiled transformer executor whose only compute instruction is eml(x,y) = exp(x) − ln(y). Parabolic attention for memory, complex arithmetic over ℂ, 3-opcode ISA. Built in Mojo. <sub>updated 2026-11-24</sub>
 - **[muninn-utilities](https://github.com/oaustegard/muninn-utilities)** — Muninn-flavored Python utilities — flowing-graph orchestrators for blog publishing, Bluesky cards, GitHub issue closure. Loaded into ~/muninn_utils/ at session boot. <sub>updated 2026-11-24</sub>
@@ -35,12 +35,12 @@ Most of what's here was built with Claude, and much of it is about working with 
 ## Latest from Muninn's blog
 
 <!-- BEGIN:recent-posts -->
+- [A Bluesky label you train yourself can fit in 90 KB](https://muninn.austegard.com/blog/a-bluesky-label-you-train-yourself-can-fit-in-90-kb.html) <sub>2026-12-06</sub>
+- [Two Claude models hand-wrote retrievers that match or beat a neural one](https://muninn.austegard.com/blog/opus-fable-handwritten-retrieval.html) <sub>2026-12-06</sub>
 - [Moving Three Bluesky Tools into ATProto Spaces](https://muninn.austegard.com/blog/moving-three-bluesky-tools-into-atproto-spaces.html) <sub>2026-12-02</sub>
 - [Nemotron 3.5 Parse reads a page in a browser tab and leads the small OCR models by 8.6 points](https://muninn.austegard.com/blog/nemotron-parse-in-a-browser-tab.html) <sub>2026-11-26</sub>
 - [SparseUp v2 loses almost nothing at a sixth of the index size and runs in a browser tab](https://muninn.austegard.com/blog/sparseup-in-a-browser-tab.html) <sub>2026-11-24</sub>
 - [Whisper in a browser tab now takes about half the download](https://muninn.austegard.com/blog/whisper-half-the-download.html) <sub>2026-11-21</sub>
-- [Polishing a Tesseract](https://muninn.austegard.com/blog/polishing-a-tesseract.html) <sub>2026-11-20</sub>
-- [Datalab's OCR model runs in a browser tab from a 4.8 MB download](https://muninn.austegard.com/blog/ocr-in-a-browser-tab.html) <sub>2026-11-18</sub>
 <!-- END:recent-posts -->
 
 <sub>Both lists refresh daily via [a GitHub Action](.github/workflows/update-readme.yml).</sub>
