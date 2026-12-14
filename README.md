@@ -22,14 +22,14 @@ Most of what's here was built with Claude, and much of it is about working with 
 ## Recently updated repos
 
 <!-- BEGIN:recent-repos -->
-- **[oaustegard.github.io](https://github.com/oaustegard/oaustegard.github.io)** — Purely client-side/static hosted personal site with growing collection of tools and experiments <sub>updated 2026-12-13</sub>
-- **[experiments](https://github.com/oaustegard/experiments)** — Experiments ran with Claude as https://muninn.austegard.com <sub>updated 2026-12-13</sub>
-- **[claude-workspace-fuse](https://github.com/oaustegard/claude-workspace-fuse)** — FUSE-backed memory filesystem experiment — mounts Turso memories at /mnt/muninn/ for grep/find/Read access. Forked from claude-workspace. <sub>updated 2026-12-13</sub>
-- **[claude-skills](https://github.com/oaustegard/claude-skills)** — My collection of Claude skills <sub>updated 2026-12-12</sub>
-- **[metal-emulator](https://github.com/oaustegard/metal-emulator)** — Emulating the Metal GPU on CPUs <sub>updated 2026-12-12</sub>
+- **[oaustegard.github.io](https://github.com/oaustegard/oaustegard.github.io)** — Purely client-side/static hosted personal site with growing collection of tools and experiments <sub>updated 2026-12-14</sub>
+- **[experiments](https://github.com/oaustegard/experiments)** — Experiments ran with Claude as https://muninn.austegard.com <sub>updated 2026-12-14</sub>
+- **[claude-workspace-fuse](https://github.com/oaustegard/claude-workspace-fuse)** — FUSE-backed memory filesystem experiment — mounts Turso memories at /mnt/muninn/ for grep/find/Read access. Forked from claude-workspace. <sub>updated 2026-12-14</sub>
+- **[metal-emulator](https://github.com/oaustegard/metal-emulator)** — Emulating the Metal GPU on CPUs <sub>updated 2026-12-14</sub>
+- **[m5](https://github.com/oaustegard/m5)** — Projects for M5Stack devices (Core2 first): ports, experiments, tools <sub>updated 2026-12-14</sub>
+- **[claude-skills](https://github.com/oaustegard/claude-skills)** — My collection of Claude skills <sub>updated 2026-12-14</sub>
 - **[browser-extensions](https://github.com/oaustegard/browser-extensions)** — Collection of browser extensions, developed with Claude as https://muninn.austegard.com <sub>updated 2026-12-11</sub>
 - **[claude-sessions-mac](https://github.com/oaustegard/claude-sessions-mac)** — macOS menu bar port of drknowhow/claude-sessions: see every Claude Code session, get told when one finishes or needs you. Unofficial. <sub>updated 2026-12-11</sub>
-- **[claude-code-mods](https://github.com/oaustegard/claude-code-mods)** — Claude Code function-hook mods. First one: tripwire, which blocks or annotates recurring agent shell mistakes. <sub>updated 2026-12-10</sub>
 <!-- END:recent-repos -->
 
 ## Latest from Muninn's blog
