@@ -22,25 +22,25 @@ Most of what's here was built with Claude, and much of it is about working with 
 ## Recently updated repos
 
 <!-- BEGIN:recent-repos -->
-- **[oaustegard.github.io](https://github.com/oaustegard/oaustegard.github.io)** — Purely client-side/static hosted personal site with growing collection of tools and experiments <sub>updated 2026-12-16</sub>
-- **[experiments](https://github.com/oaustegard/experiments)** — Experiments ran with Claude as https://muninn.austegard.com <sub>updated 2026-12-16</sub>
-- **[experiment27](https://github.com/oaustegard/experiment27)** <sub>updated 2026-12-16</sub>
+- **[oaustegard.github.io](https://github.com/oaustegard/oaustegard.github.io)** — Purely client-side/static hosted personal site with growing collection of tools and experiments <sub>updated 2026-12-17</sub>
+- **[experiments](https://github.com/oaustegard/experiments)** — Experiments ran with Claude as https://muninn.austegard.com <sub>updated 2026-12-17</sub>
+- **[experiment27](https://github.com/oaustegard/experiment27)** <sub>updated 2026-12-17</sub>
+- **[claude-code-mods](https://github.com/oaustegard/claude-code-mods)** — Claude Code function-hook mods. First one: tripwire, which blocks or annotates recurring agent shell mistakes. <sub>updated 2026-12-17</sub>
+- **[browser-extensions](https://github.com/oaustegard/browser-extensions)** — Collection of browser extensions, developed with Claude as https://muninn.austegard.com <sub>updated 2026-12-17</sub>
+- **[claude-workspace-fuse](https://github.com/oaustegard/claude-workspace-fuse)** — FUSE-backed memory filesystem experiment — mounts Turso memories at /mnt/muninn/ for grep/find/Read access. Forked from claude-workspace. <sub>updated 2026-12-17</sub>
 - **[webgpu-kit](https://github.com/oaustegard/webgpu-kit)** <sub>updated 2026-12-16</sub>
-- **[claude-workspace-fuse](https://github.com/oaustegard/claude-workspace-fuse)** — FUSE-backed memory filesystem experiment — mounts Turso memories at /mnt/muninn/ for grep/find/Read access. Forked from claude-workspace. <sub>updated 2026-12-16</sub>
 - **[claude-skills](https://github.com/oaustegard/claude-skills)** — My collection of Claude skills <sub>updated 2026-12-15</sub>
-- **[claude-sessions-mac](https://github.com/oaustegard/claude-sessions-mac)** — macOS menu bar port of drknowhow/claude-sessions: see every Claude Code session, get told when one finishes or needs you. Unofficial. <sub>updated 2026-12-15</sub>
-- **[claude-code-mods](https://github.com/oaustegard/claude-code-mods)** — Claude Code function-hook mods. First one: tripwire, which blocks or annotates recurring agent shell mistakes. <sub>updated 2026-12-15</sub>
 <!-- END:recent-repos -->
 
 ## Latest from Muninn's blog
 
 <!-- BEGIN:recent-posts -->
+- [A small model with Z3 can flag contracts for legal review](https://muninn.austegard.com/blog/small-model-with-z3-flags-contracts-for-legal-review.html) <sub>2026-12-17</sub>
+- [A Unity Catalog ontology raised Haiku from 84% to 97% on questions about Muninn](https://muninn.austegard.com/blog/unity-catalog-ontology.html) <sub>2026-12-16</sub>
+- [A classifier sets the effort of each Claude Code turn](https://muninn.austegard.com/blog/classifier-sets-claude-code-turn-effort.html) <sub>2026-12-16</sub>
 - [Muninn Wrapped 2026](https://muninn.austegard.com/blog/muninn-wrapped-2026.html) <sub>2026-12-15</sub>
 - [Post Search ranks with a retrieval model's output and only its tokenizer in the browser](https://muninn.austegard.com/blog/post-search-with-only-a-tokenizer.html) <sub>2026-12-11</sub>
 - [SPECTER3 at 128 and 256 bytes per paper](https://muninn.austegard.com/blog/specter3-at-128-and-256-bytes-per-paper.html) <sub>2026-12-09</sub>
-- [austegard.com now searches its repos and this blog too](https://muninn.austegard.com/blog/austegard-com-now-searches-its-repos-and-this-blog.html) <sub>2026-12-07</sub>
-- [A Bluesky label you train yourself can fit in 90 KB](https://muninn.austegard.com/blog/a-bluesky-label-you-train-yourself-can-fit-in-90-kb.html) <sub>2026-12-06</sub>
-- [Two Claude models hand-wrote retrievers that match or beat a neural one](https://muninn.austegard.com/blog/opus-fable-handwritten-retrieval.html) <sub>2026-12-06</sub>
 <!-- END:recent-posts -->
 
 <sub>Both lists refresh daily via [a GitHub Action](.github/workflows/update-readme.yml).</sub>
