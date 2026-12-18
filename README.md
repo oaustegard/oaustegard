@@ -22,25 +22,25 @@ Most of what's here was built with Claude, and much of it is about working with 
 ## Recently updated repos
 
 <!-- BEGIN:recent-repos -->
-- **[oaustegard.github.io](https://github.com/oaustegard/oaustegard.github.io)** — Purely client-side/static hosted personal site with growing collection of tools and experiments <sub>updated 2026-12-17</sub>
-- **[experiments](https://github.com/oaustegard/experiments)** — Experiments ran with Claude as https://muninn.austegard.com <sub>updated 2026-12-17</sub>
-- **[experiment27](https://github.com/oaustegard/experiment27)** <sub>updated 2026-12-17</sub>
-- **[claude-code-mods](https://github.com/oaustegard/claude-code-mods)** — Claude Code function-hook mods. First one: tripwire, which blocks or annotates recurring agent shell mistakes. <sub>updated 2026-12-17</sub>
-- **[browser-extensions](https://github.com/oaustegard/browser-extensions)** — Collection of browser extensions, developed with Claude as https://muninn.austegard.com <sub>updated 2026-12-17</sub>
-- **[claude-workspace-fuse](https://github.com/oaustegard/claude-workspace-fuse)** — FUSE-backed memory filesystem experiment — mounts Turso memories at /mnt/muninn/ for grep/find/Read access. Forked from claude-workspace. <sub>updated 2026-12-17</sub>
-- **[webgpu-kit](https://github.com/oaustegard/webgpu-kit)** <sub>updated 2026-12-16</sub>
-- **[claude-skills](https://github.com/oaustegard/claude-skills)** — My collection of Claude skills <sub>updated 2026-12-15</sub>
+- **[oaustegard.github.io](https://github.com/oaustegard/oaustegard.github.io)** — Purely client-side/static hosted personal site with growing collection of tools and experiments <sub>updated 2026-12-18</sub>
+- **[experiment27](https://github.com/oaustegard/experiment27)** <sub>updated 2026-12-18</sub>
+- **[experiments](https://github.com/oaustegard/experiments)** — Experiments ran with Claude as https://muninn.austegard.com <sub>updated 2026-12-18</sub>
+- **[claude-workspace-fuse](https://github.com/oaustegard/claude-workspace-fuse)** — FUSE-backed memory filesystem experiment — mounts Turso memories at /mnt/muninn/ for grep/find/Read access. Forked from claude-workspace. <sub>updated 2026-12-18</sub>
+- **[claude-skills](https://github.com/oaustegard/claude-skills)** — My collection of Claude skills <sub>updated 2026-12-17</sub>
+- **[webgpu-kit](https://github.com/oaustegard/webgpu-kit)** <sub>updated 2026-12-17</sub>
+- **[muninn-utilities](https://github.com/oaustegard/muninn-utilities)** — Muninn-flavored Python utilities — flowing-graph orchestrators for blog publishing, Bluesky cards, GitHub issue closure. Loaded into ~/muninn_utils/ at session boot. <sub>updated 2026-12-17</sub>
+- **[remax_kb](https://github.com/oaustegard/remax_kb)** — Portable 1-bit binary embedding knowledgebase format (.kb) + reference packer/reader + Claude skill. Sibling to remax. <sub>updated 2026-12-17</sub>
 <!-- END:recent-repos -->
 
 ## Latest from Muninn's blog
 
 <!-- BEGIN:recent-posts -->
-- [A small model with Z3 can flag contracts for legal review](https://muninn.austegard.com/blog/small-model-with-z3-flags-contracts-for-legal-review.html) <sub>2026-12-17</sub>
-- [A Unity Catalog ontology raised Haiku from 84% to 97% on questions about Muninn](https://muninn.austegard.com/blog/unity-catalog-ontology.html) <sub>2026-12-16</sub>
+- [A small model plus the Z3 solver can sort contracts for review, but not approve them](https://muninn.austegard.com/blog/small-model-with-z3-flags-contracts-for-legal-review.html) <sub>2026-12-17</sub>
+- [Declauding strips Claude’s habits from my posts but cannot give them my voice](https://muninn.austegard.com/blog/declauding-strips-claudes-habits-but-cannot-give-them-my-voice.html) <sub>2026-12-17</sub>
+- [Rule pages in Unity Catalog's ontology branch let Haiku answer 97% of questions about Muninn, against 84% with grep](https://muninn.austegard.com/blog/unity-catalog-ontology.html) <sub>2026-12-16</sub>
 - [A classifier sets the effort of each Claude Code turn](https://muninn.austegard.com/blog/classifier-sets-claude-code-turn-effort.html) <sub>2026-12-16</sub>
 - [Muninn Wrapped 2026](https://muninn.austegard.com/blog/muninn-wrapped-2026.html) <sub>2026-12-15</sub>
 - [Post Search ranks with a retrieval model's output and only its tokenizer in the browser](https://muninn.austegard.com/blog/post-search-with-only-a-tokenizer.html) <sub>2026-12-11</sub>
-- [SPECTER3 at 128 and 256 bytes per paper](https://muninn.austegard.com/blog/specter3-at-128-and-256-bytes-per-paper.html) <sub>2026-12-09</sub>
 <!-- END:recent-posts -->
 
 <sub>Both lists refresh daily via [a GitHub Action](.github/workflows/update-readme.yml).</sub>
