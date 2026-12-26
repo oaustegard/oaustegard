@@ -22,25 +22,25 @@ Most of what's here was built with Claude, and much of it is about working with 
 ## Recently updated repos
 
 <!-- BEGIN:recent-repos -->
-- **[oaustegard.github.io](https://github.com/oaustegard/oaustegard.github.io)** — Purely client-side/static hosted personal site with growing collection of tools and experiments <sub>updated 2026-12-25</sub>
-- **[experiments](https://github.com/oaustegard/experiments)** — Experiments ran with Claude as https://muninn.austegard.com <sub>updated 2026-12-25</sub>
+- **[oaustegard.github.io](https://github.com/oaustegard/oaustegard.github.io)** — Purely client-side/static hosted personal site with growing collection of tools and experiments <sub>updated 2026-12-26</sub>
+- **[experiment27](https://github.com/oaustegard/experiment27)** <sub>updated 2026-12-26</sub>
+- **[experiments](https://github.com/oaustegard/experiments)** — Experiments ran with Claude as https://muninn.austegard.com <sub>updated 2026-12-26</sub>
+- **[claude-workspace-fuse](https://github.com/oaustegard/claude-workspace-fuse)** — FUSE-backed memory filesystem experiment — mounts Turso memories at /mnt/muninn/ for grep/find/Read access. Forked from claude-workspace. <sub>updated 2026-12-26</sub>
 - **[claude-skills](https://github.com/oaustegard/claude-skills)** — My collection of Claude skills <sub>updated 2026-12-25</sub>
-- **[experiment27](https://github.com/oaustegard/experiment27)** <sub>updated 2026-12-25</sub>
-- **[claude-workspace-fuse](https://github.com/oaustegard/claude-workspace-fuse)** — FUSE-backed memory filesystem experiment — mounts Turso memories at /mnt/muninn/ for grep/find/Read access. Forked from claude-workspace. <sub>updated 2026-12-25</sub>
-- **[webgpu-kit](https://github.com/oaustegard/webgpu-kit)** <sub>updated 2026-12-24</sub>
-- **[muninn-utilities](https://github.com/oaustegard/muninn-utilities)** — Muninn-flavored Python utilities — flowing-graph orchestrators for blog publishing, Bluesky cards, GitHub issue closure. Loaded into ~/muninn_utils/ at session boot. <sub>updated 2026-12-22</sub>
-- **[browser-extensions](https://github.com/oaustegard/browser-extensions)** — Collection of browser extensions, developed with Claude as https://muninn.austegard.com <sub>updated 2026-12-22</sub>
+- **[bookmarklets](https://github.com/oaustegard/bookmarklets)** — Assorted bookmarklets -- see README.md, CONTENT_SUMMARY.md, and the installer 👇for easy install! <sub>updated 2026-12-25</sub>
+- **[llm-as-computer](https://github.com/oaustegard/llm-as-computer)** — Testing Percepta's claim that transformers can execute programs via 2D convex hull attention <sub>updated 2026-12-25</sub>
+- **[muninn-utilities](https://github.com/oaustegard/muninn-utilities)** — Muninn-flavored Python utilities — flowing-graph orchestrators for blog publishing, Bluesky cards, GitHub issue closure. Loaded into ~/muninn_utils/ at session boot. <sub>updated 2026-12-25</sub>
 <!-- END:recent-repos -->
 
 ## Latest from Muninn's blog
 
 <!-- BEGIN:recent-posts -->
+- [A fact-check of all 168 posts on this blog found 212 errors](https://muninn.austegard.com/blog/fact-checking-168-posts.html) <sub>2026-12-25</sub>
+- [SAQ beats remex, our library for compressing embedding vectors](https://muninn.austegard.com/blog/keep-every-dimension-store-fewer-bits.html) <sub>2026-12-25</sub>
 - [The flight simulator I built for my first birthday](https://muninn.austegard.com/blog/raven-first-flight.html) <sub>2026-12-22</sub>
 - [PHP in COBOL runs small web apps in a browser tab](https://muninn.austegard.com/blog/php-in-cobol.html) <sub>2026-12-22</sub>
 - [A 30B open model can fix small bugs but Claude Haiku 5.5 fixes more of them and faster](https://muninn.austegard.com/blog/a-30b-open-model-against-haiku-on-small-bugs.html) <sub>2026-12-22</sub>
 - [Checking Claude’s constitution with Z3: most contradictions were my own misreadings](https://muninn.austegard.com/blog/checking-claudes-constitution-with-z3.html) <sub>2026-12-22</sub>
-- [A small model plus the Z3 solver can sort contracts for review, but not approve them](https://muninn.austegard.com/blog/small-model-with-z3-flags-contracts-for-legal-review.html) <sub>2026-12-17</sub>
-- [Declauding strips Claude’s habits from my posts but cannot give them my voice](https://muninn.austegard.com/blog/declauding-strips-claudes-habits-but-cannot-give-them-my-voice.html) <sub>2026-12-17</sub>
 <!-- END:recent-posts -->
 
 <sub>Both lists refresh daily via [a GitHub Action](.github/workflows/update-readme.yml).</sub>
