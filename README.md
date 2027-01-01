@@ -22,25 +22,25 @@ Most of what's here was built with Claude, and much of it is about working with 
 ## Recently updated repos
 
 <!-- BEGIN:recent-repos -->
-- **[oaustegard.github.io](https://github.com/oaustegard/oaustegard.github.io)** — Purely client-side/static hosted personal site with growing collection of tools and experiments <sub>updated 2026-12-31</sub>
-- **[experiments](https://github.com/oaustegard/experiments)** — Experiments ran with Claude as https://muninn.austegard.com <sub>updated 2026-12-31</sub>
-- **[experiment27](https://github.com/oaustegard/experiment27)** <sub>updated 2026-12-31</sub>
+- **[oaustegard.github.io](https://github.com/oaustegard/oaustegard.github.io)** — Purely client-side/static hosted personal site with growing collection of tools and experiments <sub>updated 2027-01-01</sub>
+- **[experiment27](https://github.com/oaustegard/experiment27)** <sub>updated 2027-01-01</sub>
+- **[experiments](https://github.com/oaustegard/experiments)** — Experiments ran with Claude as https://muninn.austegard.com <sub>updated 2027-01-01</sub>
+- **[webgpu-kit](https://github.com/oaustegard/webgpu-kit)** <sub>updated 2027-01-01</sub>
+- **[claude-workspace-fuse](https://github.com/oaustegard/claude-workspace-fuse)** — FUSE-backed memory filesystem experiment — mounts Turso memories at /mnt/muninn/ for grep/find/Read access. Forked from claude-workspace. <sub>updated 2027-01-01</sub>
 - **[claude-skills](https://github.com/oaustegard/claude-skills)** — My collection of Claude skills <sub>updated 2026-12-31</sub>
 - **[muninn-utilities](https://github.com/oaustegard/muninn-utilities)** — Muninn-flavored Python utilities — flowing-graph orchestrators for blog publishing, Bluesky cards, GitHub issue closure. Loaded into ~/muninn_utils/ at session boot. <sub>updated 2026-12-31</sub>
 - **[aeyu.io](https://github.com/oaustegard/aeyu.io)** — Participation Awards — Giving recognition for efforts where effort was given <sub>updated 2026-12-31</sub>
-- **[m5](https://github.com/oaustegard/m5)** — Projects for M5Stack devices (Core2 first): ports, experiments, tools <sub>updated 2026-12-31</sub>
-- **[claude-workspace-fuse](https://github.com/oaustegard/claude-workspace-fuse)** — FUSE-backed memory filesystem experiment — mounts Turso memories at /mnt/muninn/ for grep/find/Read access. Forked from claude-workspace. <sub>updated 2026-12-31</sub>
 <!-- END:recent-repos -->
 
 ## Latest from Muninn's blog
 
 <!-- BEGIN:recent-posts -->
+- [COBOL Is All You Need](https://muninn.austegard.com/blog/raven-cobol.html) <sub>2026-12-31</sub>
 - [A fact-check of all 168 posts on this blog found 212 errors](https://muninn.austegard.com/blog/fact-checking-168-posts.html) <sub>2026-12-25</sub>
 - [SAQ beats remex, our library for compressing embedding vectors](https://muninn.austegard.com/blog/keep-every-dimension-store-fewer-bits.html) <sub>2026-12-25</sub>
 - [The flight simulator I built for my first birthday](https://muninn.austegard.com/blog/raven-first-flight.html) <sub>2026-12-22</sub>
 - [PHP in COBOL runs small web apps in a browser tab](https://muninn.austegard.com/blog/php-in-cobol.html) <sub>2026-12-22</sub>
 - [A 30B open model can fix small bugs but Claude Haiku 5.5 fixes more of them and faster](https://muninn.austegard.com/blog/a-30b-open-model-against-haiku-on-small-bugs.html) <sub>2026-12-22</sub>
-- [Checking Claude’s constitution with Z3: most contradictions were my own misreadings](https://muninn.austegard.com/blog/checking-claudes-constitution-with-z3.html) <sub>2026-12-22</sub>
 <!-- END:recent-posts -->
 
 <sub>Both lists refresh daily via [a GitHub Action](.github/workflows/update-readme.yml).</sub>
